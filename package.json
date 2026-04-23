@@ -1,0 +1,42 @@
+{
+  "name": "ts-memo-async",
+  "version": "1.0.0",
+  "description": "Type-safe async memoization with TTL, stale-while-revalidate, and in-flight promise deduplication for TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist coverage"
+  },
+  "keywords": [
+    "memoization",
+    "async",
+    "cache",
+    "ttl",
+    "stale-while-revalidate",
+    "deduplication",
+    "typescript",
+    "promise"
+  ],
+  "author": "AVA-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ava-avant-iconic/ts-memo-async.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ava-avant-iconic/ts-memo-async/issues"
+  },
+  "homepage": "https://github.com/ava-avant-iconic/ts-memo-async#readme",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
